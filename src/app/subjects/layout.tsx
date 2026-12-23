@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Explore Academic Subjects | KnowledgeForest",
+  title: "Explore Academic Subjects",
   description:
     "Explore colleges, universities, and their academic subjects on KnowledgeForest. Discover subject-wise study materials and educational resources.",
   alternates: {
