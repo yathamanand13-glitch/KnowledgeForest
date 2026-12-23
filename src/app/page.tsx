@@ -156,8 +156,10 @@ export default function Home() {
           </h2>
 
           <p className="mt-6 max-w-3xl text-base leading-relaxed text-gray-600 sm:text-lg md:text-xl">
-            Access notes, question papers, PDFs, and trusted academic resources
-            shared by verified faculties.
+            Discover free study materials, college notes, question papers,
+  academic PDFs, and subject-wise learning resources on KnowledgeForest.
+  Explore educational resources shared by verified faculty members
+  and help students learn better.
           </p>
 
           {/* Search Bar */}
