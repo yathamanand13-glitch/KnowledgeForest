@@ -152,7 +152,7 @@ export default function Home() {
         >
 
           <h2 className="max-w-5xl text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl md:text-6xl">
-            Explore Academic Knowledge Across Colleges
+            KnowledgeForest – Academic Study Materials for Every Student
           </h2>
 
           <p className="mt-6 max-w-3xl text-base leading-relaxed text-gray-600 sm:text-lg md:text-xl">
