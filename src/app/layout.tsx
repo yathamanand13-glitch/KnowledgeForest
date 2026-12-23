@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
@@ -6,7 +7,6 @@ import { ThemeProvider } from "@/components/providers/ThemeProvider";
 const inter = Inter({
   subsets: ["latin"],
 });
-
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://knowledge-forest-eight.vercel.app"),
@@ -23,13 +23,17 @@ export const metadata: Metadata = {
 
   keywords: [
     "KnowledgeForest",
-    "academic resources",
+    "Knowledge Forest",
     "study materials",
+    "free study materials",
+    "academic resources",
     "student resources",
     "college notes",
     "faculty resources",
     "educational platform",
     "learning resources",
+    "question papers",
+    "academic PDFs",
   ],
 
   openGraph: {
@@ -55,6 +59,33 @@ export const metadata: Metadata = {
   },
 };
 
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://knowledge-forest-eight.vercel.app/#organization",
+      name: "KnowledgeForest",
+      alternateName: "Knowledge Forest",
+      url: "https://knowledge-forest-eight.vercel.app",
+      description:
+        "KnowledgeForest is an academic resource-sharing platform connecting students and faculty through study materials, college notes, question papers, and educational resources.",
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://knowledge-forest-eight.vercel.app/#website",
+      name: "KnowledgeForest",
+      alternateName: "Knowledge Forest",
+      url: "https://knowledge-forest-eight.vercel.app",
+      description:
+        "Discover and share academic study materials, notes, question papers, and educational resources.",
+      publisher: {
+        "@id": "https://knowledge-forest-eight.vercel.app/#organization",
+      },
+      inLanguage: "en-IN",
+    },
+  ],
+};
 
 export default function RootLayout({
   children,
@@ -64,10 +95,17 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-  <ThemeProvider>
-    {children}
-  </ThemeProvider>
-</body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+          }}
+        />
+
+        <ThemeProvider>
+          {children}
+        </ThemeProvider>
+      </body>
     </html>
   );
 }
