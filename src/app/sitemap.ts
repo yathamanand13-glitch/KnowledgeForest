@@ -2,7 +2,7 @@
 import type { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://knowledge-forest-eight.vercel.app'
+  const baseUrl = 'https://knowledgeforest.dpdns.org'
 
   return [
     {
