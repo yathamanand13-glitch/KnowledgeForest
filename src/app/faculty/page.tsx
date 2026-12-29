@@ -1,9 +1,12 @@
+
 "use client";
 
 import {
   useState,
   useEffect,
 } from "react";
+
+import { useRouter } from "next/navigation";
 
 import AppLayout from "@/components/AppLayout";
 
@@ -17,6 +20,8 @@ import {
 } from "lucide-react";
 
 export default function FacultyPage() {
+
+  const router = useRouter();
 
   const [
     searchTerm,
@@ -325,7 +330,14 @@ export default function FacultyPage() {
                     </div>
 
                     {/* Button */}
-                    <button className="mt-8 w-full rounded-2xl bg-[#355E3B] py-4 text-lg font-medium text-white transition hover:bg-[#2d4f32]">
+                    <button
+                      onClick={() =>
+                        router.push(
+                          `/faculty/${faculty.id}`
+                        )
+                      }
+                      className="mt-8 w-full rounded-2xl bg-[#355E3B] py-4 text-lg font-medium text-white transition hover:bg-[#2d4f32]"
+                    >
 
                       View Profile
 
