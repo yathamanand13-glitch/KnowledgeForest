@@ -13,6 +13,6 @@ export default function robots(): MetadataRoute.Robots {
         '/dashboard/',
       ],
     },
-    sitemap: 'https://knowledge-forest-eight.vercel.app/sitemap.xml',
+    sitemap: 'https://knowledgeforest.dpdns.org/sitemap.xml',
   }
 }
